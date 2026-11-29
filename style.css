@@ -1,0 +1,14 @@
+*{box-sizing:border-box;margin:0}body{font-family:'Cairo',system-ui,sans-serif;background:#faf8ef;color:#776e65;display:grid;place-items:center;min-height:100vh;padding:16px}
+main{width:min(460px,100%);position:relative}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}h1{font-size:3.4rem;line-height:1;color:#776e65;font-weight:800}header p{font-size:.85rem}
+.scores{display:flex;gap:8px}.scores div{background:#bbada0;color:#fff;border-radius:8px;padding:6px 16px;text-align:center;min-width:76px}.scores span{font-size:.7rem;display:block;opacity:.85}.scores b{font-size:1.3rem}
+.actions{display:flex;gap:8px;margin-bottom:12px}button{background:#8f7a66;color:#fff;border:0;border-radius:8px;padding:9px 18px;font:inherit;cursor:pointer;transition:.15s}button:hover{background:#a08a75}
+#board{position:relative;background:#bbada0;border-radius:12px;padding:10px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;aspect-ratio:1;touch-action:none}
+.cell{background:#cdc1b4;border-radius:8px;display:grid;place-items:center;font-weight:800;font-size:clamp(1.4rem,7vw,2.2rem);transition:background .12s}
+.cell.n{animation:pop .15s}.cell.m{animation:merge .18s}
+@keyframes pop{from{transform:scale(.4);opacity:.3}}@keyframes merge{50%{transform:scale(1.15)}}
+.v2{background:#eee4da}.v4{background:#ede0c8}.v8{background:#f2b179;color:#fff}.v16{background:#f59563;color:#fff}.v32{background:#f67c5f;color:#fff}.v64{background:#f65e3b;color:#fff}
+.v128{background:#edcf72;color:#fff;font-size:clamp(1.2rem,6vw,1.9rem)}.v256{background:#edcc61;color:#fff;font-size:clamp(1.2rem,6vw,1.9rem)}.v512{background:#edc850;color:#fff;font-size:clamp(1.2rem,6vw,1.9rem)}
+.v1024,.v2048{background:#edc22e;color:#fff;font-size:clamp(1rem,5vw,1.6rem)}.v4096,.v8192{background:#3c3a32;color:#fff;font-size:clamp(1rem,5vw,1.5rem)}
+.over{position:absolute;inset:0;background:#faf8efd9;display:grid;place-content:center;gap:14px;text-align:center;border-radius:12px;font-size:2rem;font-weight:800;margin-top:0}.over[hidden]{display:none}
+footer{margin-top:14px;font-size:.78rem;text-align:center}
