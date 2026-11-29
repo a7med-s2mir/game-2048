@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2048 | Demo game by Ahmad Samir</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><div><h1>2048</h1><p>Join the tiles, reach 2048. Arrow keys or swipe.</p></div>
+<div class="scores"><div><span>SCORE</span><b id="score">0</b></div><div><span>BEST</span><b id="best">0</b></div></div></header>
+<div class="actions"><button id="new">New game</button><button id="undo">Undo</button></div>
+<div id="board" aria-label="game board"></div>
+<div id="over" class="over" hidden><p id="msg"></p><button id="retry">Try again</button></div>
+<footer>Personal demo project by Ahmad Samir. Vanilla JS, unit-tested logic.</footer>
+</main><script src="core.js"></script><script src="app.js"></script></body></html>
