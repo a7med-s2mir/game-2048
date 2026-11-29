@@ -1,0 +1,1 @@
+{ "name": "game-2048", "version": "1.0.0", "description": "2048 game in vanilla JS with tested core logic", "scripts": { "test": "node --test test/*.test.js" }, "license": "MIT" }
